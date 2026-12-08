@@ -22,7 +22,7 @@ kelompok5-log-magang/
 
 1. **Clone repositori tim**
    ```bash
-   git clone <URL_REPOSITORI_TIM_ANDA>
+   git clone <https://github.com/FFDLAN/kelompok5-log-magang.git>
    cd kelompok5-log-magang
    ```
 
