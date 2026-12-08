@@ -1,0 +1,17 @@
+# Rahasia & Lingkungan Lokal
+.env
+.env.local
+env/
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
